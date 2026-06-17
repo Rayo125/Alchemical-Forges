@@ -1,0 +1,6 @@
+{
+  "name": "Alchemical Forge",
+  "description": "Fuses everyday objects into whimsical and legendary fantasy RPG items using alchemical power.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
